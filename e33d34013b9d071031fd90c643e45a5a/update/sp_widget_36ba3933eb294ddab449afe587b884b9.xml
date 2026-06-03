@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+  <sp_widget action="INSERT_OR_UPDATE">
+    <sys_id>36ba3933eb294ddab449afe587b884b9</sys_id>
+    <sys_scope display_value="x_1910059_univer_0">e33d34013b9d071031fd90c643e45a5a</sys_scope>
+    <sys_update_name>sp_widget_36ba3933eb294ddab449afe587b884b9</sys_update_name>
+    <category>custom</category>
+    <client_script><![CDATA[api.controller = function() {
+    var c = this;
+
+    c.navigate = function(link) {
+        window.location = link;
+    };
+};
+]]></client_script>
+    <controller_as>c</controller_as>
+    <css><![CDATA[.univer-actions-wrapper {
+    padding: 16px 0;
+}
+
+.univer-actions-title {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 600;
+    color: $text-color;
+    margin: 0 0 32px;
+}
+
+.univer-actions-grid {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.univer-action-card {
+    background: $body-bg;
+    border: 1px solid $card-border-color;
+    border-radius: 12px;
+    padding: 32px 24px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 24px;
+
+    &:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+        border-color: $brand-primary-lighter;
+    }
+}
+
+.univer-action-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: $brand-primary-lighter;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+
+    .glyphicon {
+        font-size: 20px;
+        color: $brand-primary-dark;
+    }
+}
+
+.univer-action-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: $brand-primary-dark;
+    margin-bottom: 8px;
+}
+
+.univer-action-desc {
+    font-size: 14px;
+    color: $text-muted;
+    line-height: 1.5;
+}
+]]></css>
+    <data_table>sp_instance</data_table>
+    <demo_data/>
+    <description/>
+    <docs/>
+    <field_list/>
+    <has_preview>false</has_preview>
+    <id>univer_0_quick_actions_widget</id>
+    <internal>false</internal>
+    <link>function link(scope, element, attrs, controller) {
+}</link>
+    <name>University Quick Actions</name>
+    <option_schema/>
+    <public>false</public>
+    <roles/>
+    <script><![CDATA[(function() {
+    data.actions = [
+        {
+            title: "Book Wellbeing Support",
+            description: "Talk to a counsellor or access mental health resources",
+            icon: "glyphicon-heart",
+            link: "?id=sc_cat_item&sys_id=placeholder_wellbeing"
+        },
+        {
+            title: "Assignment Extension",
+            description: "Apply for an extension or special consideration",
+            icon: "glyphicon-time",
+            link: "?id=sc_cat_item&sys_id=placeholder_extension"
+        },
+        {
+            title: "Financial Help",
+            description: "Emergency grants, hardship funds, and budgeting support",
+            icon: "glyphicon-usd",
+            link: "?id=sc_cat_item&sys_id=placeholder_financial"
+        },
+        {
+            title: "Report a Concern",
+            description: "Report bullying, harassment, or safety issues confidentially",
+            icon: "glyphicon-flag",
+            link: "?id=sc_cat_item&sys_id=placeholder_concern"
+        }
+    ];
+})();
+]]></script>
+    <servicenow>false</servicenow>
+    <template><![CDATA[<div class="univer-actions-wrapper">
+  <h2 class="univer-actions-title">What do you need help with?</h2>
+  <div class="row univer-actions-grid">
+    <div class="col-md-3 col-sm-6 col-xs-12" ng-repeat="action in c.data.actions track by $index">
+      <div class="univer-action-card" ng-click="c.navigate(action.link)">
+        <div class="univer-action-icon">
+          <span class="glyphicon {{action.icon}}"></span>
+        </div>
+        <div class="univer-action-title">{{action.title}}</div>
+        <div class="univer-action-desc">{{action.description}}</div>
+      </div>
+    </div>
+  </div>
+</div>
+]]></template>
+  </sp_widget>
+</record_update>

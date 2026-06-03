@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+  <sp_widget action="INSERT_OR_UPDATE">
+    <sys_id>6138c91ebfe74cbe89c1311a89273a12</sys_id>
+    <sys_scope display_value="x_1910059_univer_0">e33d34013b9d071031fd90c643e45a5a</sys_scope>
+    <sys_update_name>sp_widget_6138c91ebfe74cbe89c1311a89273a12</sys_update_name>
+    <category>custom</category>
+    <client_script><![CDATA[api.controller = function() {
+  var c = this;
+
+  c.openArticle = function(article) {
+    window.location = '?id=kb_article&sys_id=' + article.sys_id;
+  };
+};
+]]></client_script>
+    <controller_as>c</controller_as>
+    <css><![CDATA[.univer-kb-rail {
+  padding: 0;
+}
+
+.univer-kb-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.univer-kb-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: $text-color;
+  margin: 0;
+}
+
+.univer-kb-view-all {
+  color: $link-color;
+  font-size: 14px;
+  text-decoration: none;
+
+  &:hover {
+    color: $brand-primary-dark;
+    text-decoration: underline;
+  }
+}
+
+.univer-kb-grid {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.univer-kb-card {
+  background: $body-bg;
+  border: 1px solid $card-border-color;
+  border-radius: 12px;
+  padding: 24px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+
+  &:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    border-color: $brand-primary-lighter;
+  }
+}
+
+.univer-kb-category {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 500;
+  color: $brand-primary-dark;
+  background: $brand-primary-lighter;
+  padding: 4px 10px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  align-self: flex-start;
+}
+
+.univer-kb-article-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: $text-color;
+  margin-bottom: 8px;
+  margin-top: 0;
+}
+
+.univer-kb-snippet {
+  font-size: 14px;
+  color: $text-muted;
+  line-height: 1.5;
+  flex: 1;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+.univer-kb-read-more {
+  font-size: 14px;
+  color: $link-color;
+  margin-top: 16px;
+  font-weight: 500;
+
+  &:hover {
+    color: $brand-primary-dark;
+  }
+}
+]]></css>
+    <data_table>sp_instance</data_table>
+    <demo_data/>
+    <description/>
+    <docs/>
+    <field_list/>
+    <has_preview>false</has_preview>
+    <id>univer_0_kb_rail_widget</id>
+    <internal>false</internal>
+    <link>function link(scope, element, attrs, controller) {
+}</link>
+    <name>University Knowledge Rail</name>
+    <option_schema/>
+    <public>false</public>
+    <roles/>
+    <script><![CDATA[(function() {
+  data.articles = [];
+
+  var gr = new GlideRecord('kb_knowledge');
+  gr.addQuery('workflow_state', 'published');
+  gr.orderByDesc('sys_view_count');
+  gr.setLimit(4);
+  gr.query();
+
+  while (gr.next()) {
+    var snippet = gr.getValue('text') || '';
+    if (snippet.length > 120) {
+      snippet = snippet.substring(0, 120) + '...';
+    }
+
+    data.articles.push({
+      sys_id: gr.getUniqueValue(),
+      title: gr.getValue('short_description'),
+      snippet: snippet,
+      number: gr.getValue('number'),
+      category: gr.getDisplayValue('kb_category') + ''
+    });
+  }
+
+  if (data.articles.length === 0) {
+    data.articles = [
+      { sys_id: '1', title: 'Enrolment and course changes', snippet: 'Learn how to add, drop, or swap courses during the semester.', number: 'KB0001', category: 'Academic' },
+      { sys_id: '2', title: 'Student ID and login help', snippet: 'Reset your password, activate your student account, or get a replacement ID card.', number: 'KB0002', category: 'IT Support' },
+      { sys_id: '3', title: 'Library services and study spaces', snippet: 'Book a study room, access online journals, and find quiet workspaces.', number: 'KB0003', category: 'Campus' }
+    ];
+  }
+})();
+]]></script>
+    <servicenow>false</servicenow>
+    <template><![CDATA[<div class="univer-kb-rail">
+  <div class="univer-kb-header">
+    <h2 class="univer-kb-title">Featured articles</h2>
+    <a class="univer-kb-view-all" href="?id=kb_search" role="link">View all articles</a>
+  </div>
+  <div class="row univer-kb-grid">
+    <div class="col-md-4 col-sm-6 col-xs-12"
+         ng-repeat="article in c.data.articles | limitTo:3 track by $index">
+      <div class="univer-kb-card" ng-click="c.openArticle(article)" role="button" tabindex="0">
+        <span class="univer-kb-category">{{article.category}}</span>
+        <h3 class="univer-kb-article-title">{{article.title}}</h3>
+        <p class="univer-kb-snippet">{{article.snippet}}</p>
+        <span class="univer-kb-read-more">Read more →</span>
+      </div>
+    </div>
+  </div>
+</div>
+]]></template>
+  </sp_widget>
+</record_update>

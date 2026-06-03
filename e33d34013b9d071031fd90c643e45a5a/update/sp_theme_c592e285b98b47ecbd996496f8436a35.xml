@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_theme">
+  <sp_theme action="INSERT_OR_UPDATE">
+    <sys_id>c592e285b98b47ecbd996496f8436a35</sys_id>
+    <sys_scope display_value="x_1910059_univer_0">e33d34013b9d071031fd90c643e45a5a</sys_scope>
+    <sys_update_name>sp_theme_c592e285b98b47ecbd996496f8436a35</sys_update_name>
+    <css_variables>
+// ============================================================
+// Aotearoa Coastal Theme — Variable Definitions
+// Ocean teal to pounamu green, warm sand/gold accent
+// Calm, modern, culturally grounded design language
+// ============================================================
+
+// ----------------------------------------------------------
+// Grays
+// ----------------------------------------------------------
+$gray-darker: sp-rgb(--now-color--neutral-21, #222222) !default;
+$gray-dark: sp-rgb(--now-color--neutral-18, #333333) !default;
+$gray: sp-rgb(--now-color--neutral-12, #555555) !default;
+$gray-light: sp-rgb(--now-color--neutral-7, #777777) !default;
+$gray-lighter: sp-rgb(--now-color--neutral-3, #EEEEEE) !default;
+$gray-lightest: sp-rgb(--now-color--neutral-1, #F5F5F5) !default;
+
+// ----------------------------------------------------------
+// Brand Colors — Aotearoa Coastal Palette
+// ----------------------------------------------------------
+$brand-primary: #0B7A8A !default;
+$brand-primary-dark: #065A66 !default;
+$brand-primary-darker: #033D45 !default;
+$brand-primary-light: #4EAAB7 !default;
+$brand-primary-lighter: #B8DDE3 !default;
+$brand-success: sp-rgb(--now-color--grouping-green-2, #5CB85C) !default;
+$brand-info: sp-rgb(--now-color--grouping-blue-2, #5BC0DE) !default;
+$brand-warning: sp-rgb(--now-color--grouping-yellow-2, #F0AD4E) !default;
+$brand-danger: sp-rgb(--now-color--grouping-red-2, #D9534F) !default;
+
+// ----------------------------------------------------------
+// Text Colors
+// ----------------------------------------------------------
+$text-color: sp-rgb(--now-color--text-primary, #333333) !default;
+$text-muted: sp-rgb(--now-color--text-tertiary, #777777) !default;
+$headings-color: sp-rgb(--now-color--text-primary, #222222) !default;
+$link-color: #0B7A8A !default;
+$link-hover-color: #065A66 !default;
+
+// ----------------------------------------------------------
+// Backgrounds
+// ----------------------------------------------------------
+$sp-page-bg: #F7F9FA !default;
+$body-bg: sp-rgb(--now-color--background-primary, #FFFFFF) !default;
+$panel-bg: sp-rgb(--now-color--background-primary, #FFFFFF) !default;
+$card-bg: sp-rgb(--now-color--background-primary, #FFFFFF) !default;
+$well-bg: sp-rgb(--now-color--neutral-1, #F5F5F5) !default;
+
+// ----------------------------------------------------------
+// Borders
+// ----------------------------------------------------------
+$border-color: sp-rgb(--now-color--border-primary, #DDDDDD) !default;
+$panel-border-color: sp-rgb(--now-color--border-secondary, #DDDDDD) !default;
+$card-border-color: sp-rgb(--now-color--border-tertiary, #E0E0E0) !default;
+$input-border: sp-rgb(--now-color--border-primary, #CCCCCC) !default;
+$input-border-focus: #0B7A8A !default;
+
+// ----------------------------------------------------------
+// Navbar (Light/White with teal text)
+// ----------------------------------------------------------
+$navbar-inverse-bg: #FFFFFF !default;
+$navbar-inverse-color: #333333 !default;
+$navbar-inverse-link-color: #0B7A8A !default;
+$navbar-inverse-link-hover-color: #065A66 !default;
+$navbar-inverse-link-active-color: #033D45 !default;
+$navbar-inverse-link-hover-bg: #F7F9FA !default;
+$navbar-inverse-border: sp-rgb(--now-color--border-tertiary, #E0E0E0) !default;
+$navbar-inverse-toggle-hover-bg: #F7F9FA !default;
+$navbar-inverse-toggle-icon-bar-bg: #0B7A8A !default;
+$navbar-inverse-toggle-border-color: sp-rgb(--now-color--border-primary, #DDDDDD) !default;
+
+// ----------------------------------------------------------
+// Buttons
+// ----------------------------------------------------------
+$btn-default-color: sp-rgb(--now-color--text-primary, #333333) !default;
+$btn-default-bg: sp-rgb(--now-color--background-primary, #FFFFFF) !default;
+$btn-default-border: sp-rgb(--now-color--border-primary, #CCCCCC) !default;
+$btn-primary-color: #FFFFFF !default;
+$btn-primary-bg: #0B7A8A !default;
+$btn-primary-border: #065A66 !default;
+$btn-success-color: #FFFFFF !default;
+$btn-success-bg: sp-rgb(--now-color--grouping-green-2, #5CB85C) !default;
+$btn-success-border: sp-rgb(--now-color--grouping-green-3, #4CAE4C) !default;
+$btn-info-color: #FFFFFF !default;
+$btn-info-bg: sp-rgb(--now-color--grouping-blue-2, #5BC0DE) !default;
+$btn-info-border: sp-rgb(--now-color--grouping-blue-3, #46B8DA) !default;
+$btn-warning-color: #FFFFFF !default;
+$btn-warning-bg: sp-rgb(--now-color--grouping-yellow-2, #F0AD4E) !default;
+$btn-warning-border: sp-rgb(--now-color--grouping-yellow-3, #EEA236) !default;
+$btn-danger-color: #FFFFFF !default;
+$btn-danger-bg: sp-rgb(--now-color--grouping-red-2, #D9534F) !default;
+$btn-danger-border: sp-rgb(--now-color--grouping-red-3, #D43F3A) !default;
+
+// ----------------------------------------------------------
+// States &amp; Alerts
+// ----------------------------------------------------------
+$state-success-text: sp-rgb(--now-color--alert-positive-2, #3C763D) !default;
+$state-success-bg: sp-rgb(--now-color--alert-positive-0, #DFF0D8) !default;
+$state-success-border: sp-rgb(--now-color--alert-positive-1, #D6E9C6) !default;
+$state-info-text: sp-rgb(--now-color--alert-info-2, #31708F) !default;
+$state-info-bg: sp-rgb(--now-color--alert-info-0, #D9EDF7) !default;
+$state-info-border: sp-rgb(--now-color--alert-info-1, #BCE8F1) !default;
+$state-warning-text: sp-rgb(--now-color--alert-warning-2, #8A6D3B) !default;
+$state-warning-bg: sp-rgb(--now-color--alert-warning-0, #FCF8E3) !default;
+$state-warning-border: sp-rgb(--now-color--alert-warning-1, #FAEBCC) !default;
+$state-danger-text: sp-rgb(--now-color--alert-critical-2, #A94442) !default;
+$state-danger-bg: sp-rgb(--now-color--alert-critical-0, #F2DEDE) !default;
+$state-danger-border: sp-rgb(--now-color--alert-critical-1, #EBCCD1) !default;
+
+// ----------------------------------------------------------
+// Panels &amp; Forms
+// ----------------------------------------------------------
+$panel-default-heading-bg: sp-rgb(--now-color--neutral-1, #F5F5F5) !default;
+$panel-default-border: sp-rgb(--now-color--border-primary, #DDDDDD) !default;
+$panel-default-text: sp-rgb(--now-color--text-primary, #333333) !default;
+$panel-footer-bg: sp-rgb(--now-color--neutral-1, #F5F5F5) !default;
+$input-bg: sp-rgb(--now-color--background-primary, #FFFFFF) !default;
+$input-color: sp-rgb(--now-color--text-primary, #555555) !default;
+$input-bg-disabled: sp-rgb(--now-color--neutral-2, #EEEEEE) !default;
+$input-color-placeholder: sp-rgb(--now-color--text-tertiary, #999999) !default;
+$form-group-margin-bottom: 15px !default;
+$legend-color: sp-rgb(--now-color--text-secondary, #333333) !default;
+$legend-border-color: sp-rgb(--now-color--border-tertiary, #E5E5E5) !default;
+</css_variables>
+    <footer/>
+    <footer_fixed>true</footer_fixed>
+    <header>bf5ec2f2cb10120000f8d856634c9c0c</header>
+    <icon/>
+    <logo/>
+    <logo_alt_text/>
+    <matching_now_experience_theme/>
+    <name>Aotearoa Coastal</name>
+    <navbar_fixed>true</navbar_fixed>
+    <turn_off_scss_compilation>false</turn_off_scss_compilation>
+  </sp_theme>
+</record_update>

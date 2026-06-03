@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app_info">
+    <sys_app_info action="INSERT_OR_UPDATE">
+        <properties>{"generated_using_ai":"true"}</properties>
+        <sys_class_name>sys_app_info</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 23:53:49</sys_created_on>
+        <sys_id>da22c9493b9d071031fd90c643e45a41</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="University" source="x_1910059_univer_0">e33d34013b9d071031fd90c643e45a5a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="University">e33d34013b9d071031fd90c643e45a5a</sys_scope>
+        <sys_update_name>sys_app_info_da22c9493b9d071031fd90c643e45a41</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 23:53:49</sys_updated_on>
+    </sys_app_info>
+</record_update>

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+  <sp_widget action="INSERT_OR_UPDATE">
+    <sys_id>516a9813c17a476cadafe2eecbf162ef</sys_id>
+    <sys_scope display_value="x_1910059_univer_0">e33d34013b9d071031fd90c643e45a5a</sys_scope>
+    <sys_update_name>sp_widget_516a9813c17a476cadafe2eecbf162ef</sys_update_name>
+    <category>custom</category>
+    <client_script><![CDATA[api.controller = function() {
+  var c = this;
+
+  c.searchQuery = '';
+
+  c.search = function() {
+    if (c.searchQuery && c.searchQuery.trim()) {
+      window.location = '?id=search&q=' + encodeURIComponent(c.searchQuery);
+    }
+  };
+};
+]]></client_script>
+    <controller_as>c</controller_as>
+    <css><![CDATA[.univer-hero {
+  background: linear-gradient(135deg, $brand-primary-light 0%, $brand-primary 50%, $brand-primary-dark 100%);
+  padding: 64px 24px;
+  text-align: center;
+}
+
+.univer-hero-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: $btn-primary-color;
+  margin: 0 0 8px;
+}
+
+.univer-hero-subtitle {
+  font-size: 16px;
+  color: $btn-primary-color;
+  opacity: 0.85;
+  margin: 0 0 32px;
+}
+
+.univer-hero-search-wrap {
+  max-width: 600px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.univer-hero-search-input {
+  width: 100%;
+  height: 50px;
+  border-radius: 16px;
+  border: none;
+  padding: 0 56px 0 20px;
+  font-size: 16px;
+  color: $text-color;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.univer-hero-search-input:focus {
+  outline: none;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15), 0 0 0 3px rgba($brand-primary, 0.3);
+}
+
+.univer-hero-search-btn {
+  position: absolute;
+  right: 6px;
+  top: 6px;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: $brand-primary;
+  color: $btn-primary-color;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &:hover {
+    background: $brand-primary-dark;
+  }
+}
+]]></css>
+    <data_table>sp_instance</data_table>
+    <demo_data/>
+    <description/>
+    <docs/>
+    <field_list/>
+    <has_preview>false</has_preview>
+    <id>univer_0_hero_widget</id>
+    <internal>false</internal>
+    <link>function link(scope, element, attrs, controller) {
+}</link>
+    <name>University Hero Banner</name>
+    <option_schema/>
+    <public>false</public>
+    <roles/>
+    <script><![CDATA[(function() {
+  data.firstName = "there";
+  data.greeting = "";
+
+  var userID = gs.getUserID();
+  if (userID) {
+    var gr = new GlideRecord("sys_user");
+    gr.setLimit(1);
+    gr.get(userID);
+    if (gr.isValidRecord()) {
+      var first = gr.getValue("first_name");
+      if (first) {
+        data.firstName = first;
+      }
+    }
+  }
+
+  data.greeting = "Kia ora, " + data.firstName;
+})();
+]]></script>
+    <servicenow>false</servicenow>
+    <template><![CDATA[<div class="univer-hero">
+  <div class="univer-hero-content">
+    <h1 class="univer-hero-title">{{c.data.greeting}}</h1>
+    <p class="univer-hero-subtitle">How can we help you today?</p>
+    <div class="univer-hero-search-wrap">
+      <input type="text"
+             class="univer-hero-search-input"
+             ng-model="c.searchQuery"
+             ng-keypress="$event.keyCode === 13 && c.search()"
+             placeholder="Search for help, services, or articles..."
+             aria-label="Search for help, services, or articles" />
+      <button type="button"
+              class="univer-hero-search-btn"
+              ng-click="c.search()"
+              aria-label="Search">
+        <span class="glyphicon glyphicon-search"></span>
+      </button>
+    </div>
+  </div>
+</div>
+]]></template>
+  </sp_widget>
+</record_update>

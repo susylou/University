@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_column">
+  <sp_column action="INSERT_OR_UPDATE">
+    <sys_id>78b83e8a2c1f429dba7ee7105d60981a</sys_id>
+    <sys_scope display_value="x_1910059_univer_0">e33d34013b9d071031fd90c643e45a5a</sys_scope>
+    <sys_update_name>sp_column_78b83e8a2c1f429dba7ee7105d60981a</sys_update_name>
+    <class_name/>
+    <order>1</order>
+    <semantic_tag/>
+    <size>12</size>
+    <size_lg/>
+    <size_sm>12</size_sm>
+    <size_xs/>
+    <sp_row>676b9c16c2994ba4b19858318be64731</sp_row>
+  </sp_column>
+</record_update>
