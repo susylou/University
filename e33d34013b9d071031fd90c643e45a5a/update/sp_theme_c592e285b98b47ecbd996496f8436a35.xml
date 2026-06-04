@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sp_theme">
-  <sp_theme action="INSERT_OR_UPDATE">
-    <sys_id>c592e285b98b47ecbd996496f8436a35</sys_id>
-    <sys_scope display_value="x_1910059_univer_0">e33d34013b9d071031fd90c643e45a5a</sys_scope>
-    <sys_update_name>sp_theme_c592e285b98b47ecbd996496f8436a35</sys_update_name>
-    <css_variables>
+    <sp_theme action="INSERT_OR_UPDATE">
+        <css_variables>
 // ============================================================
 // Aotearoa Coastal Theme — Variable Definitions
 // Ocean teal to pounamu green, warm sand/gold accent
@@ -127,15 +124,28 @@ $form-group-margin-bottom: 15px !default;
 $legend-color: sp-rgb(--now-color--text-secondary, #333333) !default;
 $legend-border-color: sp-rgb(--now-color--border-tertiary, #E5E5E5) !default;
 </css_variables>
-    <footer/>
-    <footer_fixed>true</footer_fixed>
-    <header>bf5ec2f2cb10120000f8d856634c9c0c</header>
-    <icon/>
-    <logo/>
-    <logo_alt_text/>
-    <matching_now_experience_theme/>
-    <name>Aotearoa Coastal</name>
-    <navbar_fixed>true</navbar_fixed>
-    <turn_off_scss_compilation>false</turn_off_scss_compilation>
-  </sp_theme>
+        <footer/>
+        <footer_fixed>true</footer_fixed>
+        <header display_value="Stock Header">bf5ec2f2cb10120000f8d856634c9c0c</header>
+        <icon/>
+        <logo/>
+        <logo_alt_text/>
+        <matching_now_experience_theme/>
+        <name>Aotearoa Coastal</name>
+        <navbar_fixed>true</navbar_fixed>
+        <sys_class_name>sp_theme</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 23:53:38</sys_created_on>
+        <sys_id>c592e285b98b47ecbd996496f8436a35</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Aotearoa Coastal</sys_name>
+        <sys_package display_value="University" source="x_1910059_univer_0">e33d34013b9d071031fd90c643e45a5a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="University">e33d34013b9d071031fd90c643e45a5a</sys_scope>
+        <sys_update_name>sp_theme_c592e285b98b47ecbd996496f8436a35</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 23:53:38</sys_updated_on>
+        <turn_off_scss_compilation>false</turn_off_scss_compilation>
+    </sp_theme>
+    <sys_translated_text action="delete_multiple" query="documentkey=c592e285b98b47ecbd996496f8436a35"/>
 </record_update>

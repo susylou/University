@@ -1,10 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
-  <sp_widget action="INSERT_OR_UPDATE">
-    <sys_id>36ba3933eb294ddab449afe587b884b9</sys_id>
-    <sys_scope display_value="x_1910059_univer_0">e33d34013b9d071031fd90c643e45a5a</sys_scope>
-    <sys_update_name>sp_widget_36ba3933eb294ddab449afe587b884b9</sys_update_name>
-    <category>custom</category>
-    <client_script><![CDATA[api.controller = function() {
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller = function() {
     var c = this;
 
     c.navigate = function(link) {
@@ -12,8 +9,8 @@
     };
 };
 ]]></client_script>
-    <controller_as>c</controller_as>
-    <css><![CDATA[.univer-actions-wrapper {
+        <controller_as>c</controller_as>
+        <css>.univer-actions-wrapper {
     padding: 16px 0;
 }
 
@@ -45,7 +42,7 @@
     align-items: center;
     margin-bottom: 24px;
 
-    &:hover {
+    &amp;:hover {
         transform: translateY(-4px);
         box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
         border-color: $brand-primary-lighter;
@@ -80,22 +77,22 @@
     color: $text-muted;
     line-height: 1.5;
 }
-]]></css>
-    <data_table>sp_instance</data_table>
-    <demo_data/>
-    <description/>
-    <docs/>
-    <field_list/>
-    <has_preview>false</has_preview>
-    <id>univer_0_quick_actions_widget</id>
-    <internal>false</internal>
-    <link>function link(scope, element, attrs, controller) {
-}</link>
-    <name>University Quick Actions</name>
-    <option_schema/>
-    <public>false</public>
-    <roles/>
-    <script><![CDATA[(function() {
+</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>univer_0_quick_actions_widget</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+}]]></link>
+        <name>University Quick Actions</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
     data.actions = [
         {
             title: "Book Wellbeing Support",
@@ -124,8 +121,20 @@
     ];
 })();
 ]]></script>
-    <servicenow>false</servicenow>
-    <template><![CDATA[<div class="univer-actions-wrapper">
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 23:53:39</sys_created_on>
+        <sys_id>36ba3933eb294ddab449afe587b884b9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>University Quick Actions</sys_name>
+        <sys_package display_value="University" source="x_1910059_univer_0">e33d34013b9d071031fd90c643e45a5a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="University">e33d34013b9d071031fd90c643e45a5a</sys_scope>
+        <sys_update_name>sp_widget_36ba3933eb294ddab449afe587b884b9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 23:53:39</sys_updated_on>
+        <template><![CDATA[<div class="univer-actions-wrapper">
   <h2 class="univer-actions-title">What do you need help with?</h2>
   <div class="row univer-actions-grid">
     <div class="col-md-3 col-sm-6 col-xs-12" ng-repeat="action in c.data.actions track by $index">
@@ -140,5 +149,5 @@
   </div>
 </div>
 ]]></template>
-  </sp_widget>
+    </sp_widget>
 </record_update>

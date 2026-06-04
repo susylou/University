@@ -1,10 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
-  <sp_widget action="INSERT_OR_UPDATE">
-    <sys_id>6138c91ebfe74cbe89c1311a89273a12</sys_id>
-    <sys_scope display_value="x_1910059_univer_0">e33d34013b9d071031fd90c643e45a5a</sys_scope>
-    <sys_update_name>sp_widget_6138c91ebfe74cbe89c1311a89273a12</sys_update_name>
-    <category>custom</category>
-    <client_script><![CDATA[api.controller = function() {
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller = function() {
   var c = this;
 
   c.openArticle = function(article) {
@@ -12,8 +9,8 @@
   };
 };
 ]]></client_script>
-    <controller_as>c</controller_as>
-    <css><![CDATA[.univer-kb-rail {
+        <controller_as>c</controller_as>
+        <css>.univer-kb-rail {
   padding: 0;
 }
 
@@ -36,7 +33,7 @@
   font-size: 14px;
   text-decoration: none;
 
-  &:hover {
+  &amp;:hover {
     color: $brand-primary-dark;
     text-decoration: underline;
   }
@@ -59,7 +56,7 @@
   display: flex;
   flex-direction: column;
 
-  &:hover {
+  &amp;:hover {
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
     border-color: $brand-primary-lighter;
   }
@@ -102,26 +99,26 @@
   margin-top: 16px;
   font-weight: 500;
 
-  &:hover {
+  &amp;:hover {
     color: $brand-primary-dark;
   }
 }
-]]></css>
-    <data_table>sp_instance</data_table>
-    <demo_data/>
-    <description/>
-    <docs/>
-    <field_list/>
-    <has_preview>false</has_preview>
-    <id>univer_0_kb_rail_widget</id>
-    <internal>false</internal>
-    <link>function link(scope, element, attrs, controller) {
-}</link>
-    <name>University Knowledge Rail</name>
-    <option_schema/>
-    <public>false</public>
-    <roles/>
-    <script><![CDATA[(function() {
+</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>univer_0_kb_rail_widget</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+}]]></link>
+        <name>University Knowledge Rail</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
   data.articles = [];
 
   var gr = new GlideRecord('kb_knowledge');
@@ -154,8 +151,20 @@
   }
 })();
 ]]></script>
-    <servicenow>false</servicenow>
-    <template><![CDATA[<div class="univer-kb-rail">
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 23:53:40</sys_created_on>
+        <sys_id>6138c91ebfe74cbe89c1311a89273a12</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>University Knowledge Rail</sys_name>
+        <sys_package display_value="University" source="x_1910059_univer_0">e33d34013b9d071031fd90c643e45a5a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="University">e33d34013b9d071031fd90c643e45a5a</sys_scope>
+        <sys_update_name>sp_widget_6138c91ebfe74cbe89c1311a89273a12</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 23:53:40</sys_updated_on>
+        <template><![CDATA[<div class="univer-kb-rail">
   <div class="univer-kb-header">
     <h2 class="univer-kb-title">Featured articles</h2>
     <a class="univer-kb-view-all" href="?id=kb_search" role="link">View all articles</a>
@@ -173,5 +182,5 @@
   </div>
 </div>
 ]]></template>
-  </sp_widget>
+    </sp_widget>
 </record_update>

@@ -1,15 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sp_column">
-  <sp_column action="INSERT_OR_UPDATE">
-    <sys_id>8d4c8bf2ffaa445e9dea8f32e7a583cd</sys_id>
-    <sys_scope display_value="x_1910059_univer_0">e33d34013b9d071031fd90c643e45a5a</sys_scope>
-    <sys_update_name>sp_column_8d4c8bf2ffaa445e9dea8f32e7a583cd</sys_update_name>
-    <class_name/>
-    <order>1</order>
-    <semantic_tag/>
-    <size>12</size>
-    <size_lg/>
-    <size_sm>12</size_sm>
-    <size_xs/>
-    <sp_row>5bd4ed6fc34c48368f8f9730e76eb70d</sp_row>
-  </sp_column>
+    <sp_column action="INSERT_OR_UPDATE">
+        <aria_label/>
+        <class_name/>
+        <order>1</order>
+        <semantic_tag/>
+        <size>12</size>
+        <size_lg/>
+        <size_sm>12</size_sm>
+        <size_xs/>
+        <sp_row display_value="1">5bd4ed6fc34c48368f8f9730e76eb70d</sp_row>
+        <sys_class_name>sp_column</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-03 23:53:12</sys_created_on>
+        <sys_id>8d4c8bf2ffaa445e9dea8f32e7a583cd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1</sys_name>
+        <sys_package display_value="University" source="x_1910059_univer_0">e33d34013b9d071031fd90c643e45a5a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="University">e33d34013b9d071031fd90c643e45a5a</sys_scope>
+        <sys_update_name>sp_column_8d4c8bf2ffaa445e9dea8f32e7a583cd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-03 23:53:12</sys_updated_on>
+    </sp_column>
 </record_update>
